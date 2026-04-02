@@ -1,0 +1,14 @@
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\bin\Debug\net10.0-windows\VisualizationOfAStar.exe
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\bin\Debug\net10.0-windows\VisualizationOfAStar.deps.json
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\bin\Debug\net10.0-windows\VisualizationOfAStar.runtimeconfig.json
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\bin\Debug\net10.0-windows\VisualizationOfAStar.dll
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\bin\Debug\net10.0-windows\VisualizationOfAStar.pdb
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\VisualizationOfAStar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\VisualizationOfAStar.AssemblyInfoInputs.cache
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\VisualizationOfAStar.AssemblyInfo.cs
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\VisualizationOfAStar.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\VisualizationOfAStar.dll
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\refint\VisualizationOfAStar.dll
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\VisualizationOfAStar.pdb
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\VisualizationOfAStar.genruntimeconfig.cache
+C:\Users\LENOVO\RiderProjects\VisualizationOfAStar\VisualizationOfAStar\obj\Debug\net10.0-windows\ref\VisualizationOfAStar.dll
